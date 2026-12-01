@@ -66,6 +66,26 @@ footer{padding:28px 0;font-size:.8rem;color:var(--slate);border-top:1px solid va
 @media(max-width:800px){nav,.site-nav{display:none}.menu{display:block}.hero{padding:70px 0}.hero:after{width:230px;height:230px;right:-120px}.workgrid{display:block}.workcard{margin-bottom:18px}.pillars{grid-template-columns:1fr 1fr}.case,.aboutgrid,.contactbox{grid-template-columns:1fr;gap:30px}.trow{grid-template-columns:1fr;gap:5px}}
 
 :root{--clay-text:#a4493a}
+.hero{padding:58px 0 46px}
+.hero:after{width:300px;height:300px;border-radius:0;background:none;border:3px solid #c46a5a;opacity:.75;transform:rotate(45deg);right:-110px;top:6px}
+.hero:before{content:"";position:absolute;width:140px;height:140px;border:2px solid var(--border);transform:rotate(45deg);right:140px;top:170px;z-index:0}
+.section{padding:60px 0}.head{margin-bottom:28px}.case{padding:48px 0}
+
+.tags{display:flex;flex-wrap:wrap;align-items:center;gap:6px 0}
+.tag{font-size:.68rem;font-weight:700;text-transform:uppercase;letter-spacing:.14em;padding:0;border:0;border-radius:0;background:none;color:var(--slate)}
+.tag:first-child{color:var(--clay-text)}
+.tag+.tag::before{content:"";display:inline-block;width:5px;height:5px;background:var(--clay);transform:rotate(45deg);margin:0 11px 2px 11px}
+.aboutgrid,#toolbox .head,.contactbox{display:grid;grid-template-columns:1.1fr .9fr;gap:90px}
+#toolbox .head{align-items:end}.contactbox{align-items:end}.contactbox .btn{justify-self:start}
+@media(max-width:800px){#toolbox .head,.contactbox{grid-template-columns:1fr;gap:20px}}
+.head p.oneline{white-space:normal;max-width:640px}
+.hero .proof{max-width:none}
+.toolcard .tools{display:flex;flex-wrap:wrap;gap:9px 24px}
+.toolcard .tools .tag{position:relative;padding-left:14px;color:#3d4a5c}
+.toolcard .tools .tag::before,.toolcard .tools .tag+.tag::before{content:"";position:absolute;left:0;top:.42em;width:5px;height:5px;margin:0;background:#c46a5a;transform:rotate(45deg)}
+.pdflinks{display:flex;flex-direction:column;gap:6px;align-items:flex-end}
+.clabel{color:var(--clay-text)}
+@media(max-width:800px){.hero{padding:44px 0 36px}.hero:after{width:190px;height:190px;right:-95px;top:18px}.hero:before{display:none}.section{padding:44px 0}.case{padding:38px 0}}
 .eyebrow,.num,.trow .label,.arrow,.pdf{color:var(--clay-text)}
 .section.dark .eyebrow,.section.dark .num{color:var(--border)}
 .eyebrow,.num{font-size:.78rem}.tag{font-size:.75rem}
@@ -104,13 +124,13 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--ink);outline-offset
 <main>
 <section class="hero"><div class="container">
 <div class="eyebrow">EXPERIENCE</div>
-<h1>25 years, five industries, one skill: clarity.</h1>
+<h1>Many industries, one skill: clarity.</h1>
 <p class="intro">I've used teaching, translation, technical writing, structured authoring and leadership to do one thing: make complex knowledge usable.</p>
 </div></section>
 <section class="section"><div class="container">
-<div class="head"><h2>Career<br>timeline.</h2><p>Where the work in this portfolio comes from, most recent first.</p></div>
+<div class="head"><h2>Career timeline.</h2><p>Where the work in this portfolio comes from, most recent first.</p></div>
 <div class="timeline">
-<div class="trow"><div class="label">ONGOING</div><div><h3>Teaching and knowledge sharing</h3><p>I give French lessons and run knowledge-sharing sessions on writing for engineers, technical teams and documentation practices. Find my courses and resources on <a href="https://your-teaching-website.example" target="_blank" rel="noopener">my teaching website</a>.</p></div></div>
+<div class="trow"><div class="label">ONGOING</div><div><h3>Teaching, writing, and knowledge sharing</h3><p>I give French and English lessons, write documentation and run knowledge-sharing sessions on writing and documentation practices. If you want to learn French or English, check <a href="https://your-teaching-website.example" target="_blank" rel="noopener">my teaching website</a>.</p></div></div>
 <div class="trow"><div class="label">2019 – 2025</div><div><h3>Technical Writer · Elektrobit GmbH, Erlangen</h3><p>I wrote documentation with Docs-as-Code and DevOps workflows integrated into CI/CD pipelines, and worked with developers, product owners, UX specialists and SMEs to align it with product roadmaps. I led knowledge-sharing sessions on structured authoring that development teams adopted, mentored junior writers, served as Scrum Master for six months and piloted AI-assisted review with GitHub Copilot to reduce review time.</p></div></div>
 <div class="trow"><div class="label">2012 – 2019</div><div><h3>Technical Communications Lead · Schlumberger, Montpellier</h3><p>I led the migration of legacy documentation to a DITA-based CCMS, which increased content reuse and reduced duplication. I managed and mentored a team of three writers, and built reusable modules for global platforms that standardized terminology across projects.</p></div></div>
 <div class="trow"><div class="label">2000 – 2011</div><div><h3>Technical Writer · Ericsson, EADS, Hewlett-Packard, Sigma, Nortel</h3><p>I created and translated English and French documentation for telecom and aerospace product lines in France, the UK and Sweden, designed technical illustrations and diagrams, and supported structured content practices.</p></div></div>

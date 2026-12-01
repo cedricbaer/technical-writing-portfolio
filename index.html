@@ -70,6 +70,26 @@ footer{padding:28px 0;font-size:.8rem;color:var(--slate);border-top:1px solid va
 
 .proof{font-family:var(--font-ui);font-size:.8rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--slate);border-top:1px solid var(--border);margin:44px 0 0;padding-top:18px;max-width:900px}
 :root{--clay-text:#a4493a}
+.hero{padding:58px 0 46px}
+.hero:after{width:300px;height:300px;border-radius:0;background:none;border:3px solid #c46a5a;opacity:.75;transform:rotate(45deg);right:-110px;top:6px}
+.hero:before{content:"";position:absolute;width:140px;height:140px;border:2px solid var(--border);transform:rotate(45deg);right:140px;top:170px;z-index:0}
+.section{padding:60px 0}.head{margin-bottom:28px}.case{padding:48px 0}
+
+.tags{display:flex;flex-wrap:wrap;align-items:center;gap:6px 0}
+.tag{font-size:.68rem;font-weight:700;text-transform:uppercase;letter-spacing:.14em;padding:0;border:0;border-radius:0;background:none;color:var(--slate)}
+.tag:first-child{color:var(--clay-text)}
+.tag+.tag::before{content:"";display:inline-block;width:5px;height:5px;background:var(--clay);transform:rotate(45deg);margin:0 11px 2px 11px}
+.aboutgrid,#toolbox .head,.contactbox{display:grid;grid-template-columns:1.1fr .9fr;gap:90px}
+#toolbox .head{align-items:end}.contactbox{align-items:end}.contactbox .btn{justify-self:start}
+@media(max-width:800px){#toolbox .head,.contactbox{grid-template-columns:1fr;gap:20px}}
+.head p.oneline{white-space:normal;max-width:640px}
+.hero .proof{max-width:none}
+.toolcard .tools{display:flex;flex-wrap:wrap;gap:9px 24px}
+.toolcard .tools .tag{position:relative;padding-left:14px;color:#3d4a5c}
+.toolcard .tools .tag::before,.toolcard .tools .tag+.tag::before{content:"";position:absolute;left:0;top:.42em;width:5px;height:5px;margin:0;background:#c46a5a;transform:rotate(45deg)}
+.pdflinks{display:flex;flex-direction:column;gap:6px;align-items:flex-end}
+.clabel{color:var(--clay-text)}
+@media(max-width:800px){.hero{padding:44px 0 36px}.hero:after{width:190px;height:190px;right:-95px;top:18px}.hero:before{display:none}.section{padding:44px 0}.case{padding:38px 0}}
 .eyebrow,.num,.trow .label,.arrow,.pdf{color:var(--clay-text)}
 .section.dark .eyebrow,.section.dark .num{color:var(--border)}
 .eyebrow,.num{font-size:.78rem}.tag{font-size:.75rem}
@@ -118,22 +138,30 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--ink);outline-offset
 
 <main>
 <section class="hero"><div class="container">
-<div class="eyebrow">TECHNICAL WRITING</div>
+<div class="eyebrow">TECHNICAL COMMUNICATION</div>
 <h1>Complex products,<br><span style="color:#3d4a5c">clearly explained.</span></h1>
-<p class="intro">Technical writer with 25 years in software, automotive, aerospace and telecoms. I write documentation people can actually use.</p>
+<p class="intro">Technical writer and documentation engineer with 25 years in IT, automotive, cybersecurity, oil services, aerospace and telecoms. I write documentation people can actually use.</p>
 <div class="cta"><a class="btn dark" href="work.html">Explore the work ↗</a><a class="btn light" href="about.html">About me</a></div>
-<p class="proof">25 years · Automotive software · Oil services · Telecoms · Aerospace · IT · English &amp; French · DITA · Docs-as-Code</p>
+<p class="proof">Engineering Documentation | Docs-as-Code | Structured Authoring | Agile Development | Information Architecture</p>
 </div></section>
 
-<section class="section"><div class="container"><div class="head"><h2>Selected<br>work.</h2><p>Real project samples, anonymized where needed, plus short examples of how I approach structure, style and migration.</p></div>
+<section class="section"><div class="container"><div class="head"><h2>Selected work.</h2><p class="oneline">User guides, installation guides, product descriptions, trainings, knowledge sharing sessions, and structured content.</p></div>
 <div class="workgrid">
 <a class="workcard" href="work.html#installation"><div class="visual"><img src="assets/installation-guide-preview.png" alt="First page of the Installation Guide sample" loading="lazy"></div><div class="workbody"><div class="tags"><span class="tag">INSTALLATION</span><span class="tag">DEPLOYMENT</span><span class="tag">LICENSING</span></div><h3>Installation Guide</h3><p>Install, deploy, license, configure, troubleshoot: one guide for two audiences.</p><span class="arrow">View project →</span></div></a>
+
+<a class="workcard" href="work.html#product-description"><div class="visual"><img src="assets/automotive-product-description-preview.png" alt="Cover of the anonymized product description for automotive ECU software" loading="lazy"></div><div class="workbody"><div class="tags"><span class="tag">AUTOMOTIVE</span><span class="tag">PRODUCT DESCRIPTION</span><span class="tag">DOCS-AS-CODE</span></div><h3>Product Description for Automotive ECU Software</h3><p>A product description for automotive ECU software, one of about ten variants, one per OEM.</p><span class="arrow">View project →</span></div></a>
 
 <a class="workcard" href="work.html#vx720-user-guide"><div class="visual"><img src="assets/veltrix-vx720-user-guide-preview.png" alt="First page of the VX-720 Cordless Phone User Guide" loading="lazy"></div><div class="workbody"><div class="tags"><span class="tag">USER GUIDE</span><span class="tag">TELECOMMUNICATIONS</span><span class="tag">TROUBLESHOOTING</span></div><h3>VX-720 Cordless Phone User Guide</h3><p>A user guide for a business cordless phone, from installation to troubleshooting.</p><span class="arrow">View project →</span></div></a>
 
 <a class="workcard" href="work.html#vx720-online-help"><div class="visual"><img src="assets/vx720-help-preview.png" alt="Preview of the VX-720 online help prototype" loading="lazy"></div><div class="workbody"><div class="tags"><span class="tag">DITA</span><span class="tag">ONLINE HELP</span><span class="tag">INFORMATION ARCHITECTURE</span></div><h3>From PDF to task-based online help</h3><p>A 2008 PDF guide, rebuilt as a searchable online help.</p><span class="arrow">View project →</span></div></a>
 
 <a class="workcard" href="work.html#treatment-guide"><div class="visual"><img src="assets/body-face-treatment-usage-guide.png" alt="French usage guide showing body and face treatment gestures for a consumer treatment device" loading="lazy"></div><div class="workbody"><div class="tags"><span class="tag">USER GUIDE</span><span class="tag">CONSUMER PRODUCT</span></div><h3>Usage Guide — Body &amp; Face Treatment Device</h3><p>A printed leaflet that taught users to operate a treatment device on their own.</p><span class="arrow">View project →</span></div></a>
+
+<a class="workcard" href="work.html#dcms-training"><div class="visual"><img src="assets/dcms-training-preview.png" alt="Title screen of the interactive DITA transition training deck" loading="lazy"></div><div class="workbody"><div class="tags"><span class="tag">TRAINING</span><span class="tag">DITA ADOPTION</span><span class="tag">DQTI</span></div><h3>From documents to topics: training for the DITA transition</h3><p>A 2015 interactive course: DQTI, structured authoring and minimalism for the move to DITA.</p><span class="arrow">View project →</span></div></a>
+
+<a class="workcard" href="work.html#training"><div class="visual"><img src="assets/structuring-documentation-preview.png" alt="Slide from the training deck on topic-based writing and minimalism" loading="lazy"></div><div class="workbody"><div class="tags"><span class="tag">TRAINING</span><span class="tag">TOPIC-BASED WRITING</span><span class="tag">MINIMALISM</span></div><h3>Structuring documentation and using minimalism</h3><p>A training deck on topic-based writing, reuse and minimalism.</p><span class="arrow">View project →</span></div></a>
+
+<a class="workcard" href="work.html#wellscape"><div class="visual"><img src="assets/wellscape-guide-preview.png" alt="Cover of the anonymized Wellscape installation and licensing guide" loading="lazy"></div><div class="workbody"><div class="tags"><span class="tag">SOFTWARE</span><span class="tag">LICENSING</span><span class="tag">FROM SCRATCH</span></div><h3>Wellscape Installation and Licensing Guide</h3><p>An installation and licensing guide written alone and from scratch for geoscience software.</p><span class="arrow">View project →</span></div></a>
 
 <a class="workcard" href="work.html#github-review"><div class="visual"><img src="assets/github-review-procedure-preview.png" alt="First page of the GitHub review procedure" loading="lazy"></div><div class="workbody"><div class="tags"><span class="tag">GITHUB</span><span class="tag">REVIEW WORKFLOW</span><span class="tag">DOCS-AS-CODE</span></div><h3>GitHub Review Procedure</h3><p>An internal procedure that guides reviewers from pull request to approval.</p><span class="arrow">View project →</span></div></a>
 
@@ -145,7 +173,7 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--ink);outline-offset
 </div></div></section>
 
 <section class="section dark"><div class="container"><div class="eyebrow" style="color:#b7c3d0">THE BIGGER PICTURE</div><p class="statement">Good documentation is not just <em>good writing.</em> It is structure, process, collaboration and knowing what the reader actually needs.</p>
-<div class="pillars"><div class="pillar"><b>Technical writing</b><span>User, admin and procedural docs across five industries</span></div><div class="pillar"><b>Structured authoring</b><span>Led a legacy-to-DITA CCMS migration</span></div><div class="pillar"><b>Content strategy</b><span>Docs-as-Code with CI/CD pipelines</span></div><div class="pillar"><b>Leadership</b><span>Managed a team of three; Scrum Master for six months</span></div></div></div></section>
+<div class="pillars"><div class="pillar"><b>Technical writing</b><span>User, admin and procedural docs across many industries</span></div><div class="pillar"><b>Structured authoring</b><span>Led a legacy-to-DITA CCMS migration</span></div><div class="pillar"><b>Content strategy</b><span>Docs-as-Code with CI/CD pipelines</span></div><div class="pillar"><b>Leadership</b><span>Managed a team of three; Scrum Master for six months</span></div></div></div></section>
 
 <section class="section"><div class="container"><div class="aboutgrid"><div><div class="eyebrow">THE SHORT VERSION</div><h2>Language first.<br>Technology next.<br>Documentation in between.</h2></div><div><p>I started out teaching, then studied technical communication and specialized translation. That led to almost 25 years of documentation work across automotive software, oil services, telecommunications, aerospace and IT.</p><a class="btn blue" href="about.html">Read my story →</a></div></div></div></section>
 <section class="section" id="toolbox"><div class="container"><div class="head"><div><div class="eyebrow">TOOLBOX</div><h2>The tools behind the work.</h2></div><div><p>Structured authoring, Docs-as-Code and review workflows, with the tools I use every day.</p><a class="btn blue" href="experience.html#toolbox">See the full toolbox →</a></div></div></div></section>

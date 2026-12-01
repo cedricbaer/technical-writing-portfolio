@@ -66,6 +66,26 @@ footer{padding:28px 0;font-size:.8rem;color:var(--slate);border-top:1px solid va
 @media(max-width:800px){nav,.site-nav{display:none}.menu{display:block}.hero{padding:70px 0}.hero:after{width:230px;height:230px;right:-120px}.workgrid{display:block}.workcard{margin-bottom:18px}.pillars{grid-template-columns:1fr 1fr}.case,.aboutgrid,.contactbox{grid-template-columns:1fr;gap:30px}.trow{grid-template-columns:1fr;gap:5px}}
 
 :root{--clay-text:#a4493a}
+.hero{padding:58px 0 46px}
+.hero:after{width:300px;height:300px;border-radius:0;background:none;border:3px solid #c46a5a;opacity:.75;transform:rotate(45deg);right:-110px;top:6px}
+.hero:before{content:"";position:absolute;width:140px;height:140px;border:2px solid var(--border);transform:rotate(45deg);right:140px;top:170px;z-index:0}
+.section{padding:60px 0}.head{margin-bottom:28px}.case{padding:48px 0}
+
+.tags{display:flex;flex-wrap:wrap;align-items:center;gap:6px 0}
+.tag{font-size:.68rem;font-weight:700;text-transform:uppercase;letter-spacing:.14em;padding:0;border:0;border-radius:0;background:none;color:var(--slate)}
+.tag:first-child{color:var(--clay-text)}
+.tag+.tag::before{content:"";display:inline-block;width:5px;height:5px;background:var(--clay);transform:rotate(45deg);margin:0 11px 2px 11px}
+.aboutgrid,#toolbox .head,.contactbox{display:grid;grid-template-columns:1.1fr .9fr;gap:90px}
+#toolbox .head{align-items:end}.contactbox{align-items:end}.contactbox .btn{justify-self:start}
+@media(max-width:800px){#toolbox .head,.contactbox{grid-template-columns:1fr;gap:20px}}
+.head p.oneline{white-space:normal;max-width:640px}
+.hero .proof{max-width:none}
+.toolcard .tools{display:flex;flex-wrap:wrap;gap:9px 24px}
+.toolcard .tools .tag{position:relative;padding-left:14px;color:#3d4a5c}
+.toolcard .tools .tag::before,.toolcard .tools .tag+.tag::before{content:"";position:absolute;left:0;top:.42em;width:5px;height:5px;margin:0;background:#c46a5a;transform:rotate(45deg)}
+.pdflinks{display:flex;flex-direction:column;gap:6px;align-items:flex-end}
+.clabel{color:var(--clay-text)}
+@media(max-width:800px){.hero{padding:44px 0 36px}.hero:after{width:190px;height:190px;right:-95px;top:18px}.hero:before{display:none}.section{padding:44px 0}.case{padding:38px 0}}
 .eyebrow,.num,.trow .label,.arrow,.pdf{color:var(--clay-text)}
 .section.dark .eyebrow,.section.dark .num{color:var(--border)}
 .eyebrow,.num{font-size:.78rem}.tag{font-size:.75rem}
@@ -109,13 +129,13 @@ h1,h2,h3,p,a{overflow-wrap:break-word;hyphens:auto}
 <main>
 <section class="hero"><div class="container">
 <div class="eyebrow">PARCOURS</div>
-<h1>25 ans, cinq secteurs, une compétence : la clarté.</h1>
+<h1>Plusieurs secteurs, une compétence : la clarté.</h1>
 <p class="intro">J’ai mobilisé l’enseignement, la traduction, la rédaction technique, la rédaction structurée et le leadership pour une seule chose : rendre les connaissances complexes utilisables.</p>
 </div></section>
 <section class="section"><div class="container">
-<div class="head"><h2>Parcours<br>chronologique.</h2><p>D’où viennent les travaux de ce portfolio, du plus récent au plus ancien.</p></div>
+<div class="head"><h2>Parcours chronologique.</h2><p>D’où viennent les travaux de ce portfolio, du plus récent au plus ancien.</p></div>
 <div class="timeline">
-<div class="trow"><div class="label">EN COURS</div><div><h3>Enseignement et partage de connaissances</h3><p>Je donne des cours de français et j’anime des sessions de partage de connaissances sur l’écriture pour les ingénieurs, les équipes techniques et les pratiques documentaires. Retrouvez mes cours et ressources sur <a href="https://your-teaching-website.example" target="_blank" rel="noopener">mon site d’enseignement</a>.</p></div></div>
+<div class="trow"><div class="label">EN COURS</div><div><h3>Enseignement, rédaction et partage de connaissances</h3><p>Je donne des cours de français et d’anglais, je rédige de la documentation et j’anime des sessions de partage de connaissances sur l’écriture et les pratiques documentaires. Si vous souhaitez apprendre le français ou l’anglais, consultez <a href="https://your-teaching-website.example" target="_blank" rel="noopener">mon site d’enseignement</a>.</p></div></div>
 <div class="trow"><div class="label">2019 – 2025</div><div><h3>Rédacteur technique · Elektrobit GmbH, Erlangen</h3><p>J’ai rédigé de la documentation avec des workflows Docs-as-Code et DevOps intégrés aux pipelines CI/CD, et travaillé avec des développeurs, des product owners, des spécialistes UX et des experts métier (SME) pour l’aligner sur les feuilles de route produit. J’ai animé des sessions de partage sur la rédaction structurée, adoptées par les équipes de développement, accompagné des rédacteurs juniors, assuré le rôle de Scrum Master pendant six mois et piloté une relecture assistée par IA avec GitHub Copilot pour réduire le temps de relecture.</p></div></div>
 <div class="trow"><div class="label">2012 – 2019</div><div><h3>Responsable communication technique · Schlumberger, Montpellier</h3><p>J’ai dirigé la migration d’une documentation héritée vers un CCMS basé sur DITA, ce qui a augmenté la réutilisation des contenus et réduit les doublons. J’ai encadré une équipe de trois rédacteurs et développé des modules réutilisables pour des plateformes mondiales, qui ont harmonisé la terminologie entre les projets.</p></div></div>
 <div class="trow"><div class="label">2000 – 2011</div><div><h3>Rédacteur technique · Ericsson, EADS, Hewlett-Packard, Sigma, Nortel</h3><p>J’ai créé et traduit de la documentation en anglais et en français pour des gammes de produits télécoms et aérospatiales en France, au Royaume-Uni et en Suède, conçu des illustrations et des schémas techniques, et soutenu les pratiques de contenu structuré.</p></div></div>

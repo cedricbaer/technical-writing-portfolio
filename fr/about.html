@@ -68,6 +68,26 @@ footer{padding:28px 0;font-size:.8rem;color:var(--slate);border-top:1px solid va
 @media(max-width:800px){nav,.site-nav{display:none}.menu{display:block}.hero{padding:70px 0}.hero:after{width:230px;height:230px;right:-120px}.workgrid{display:block}.workcard{margin-bottom:18px}.pillars{grid-template-columns:1fr 1fr}.case,.aboutgrid,.contactbox{grid-template-columns:1fr;gap:30px}.trow{grid-template-columns:1fr;gap:5px}}
 
 :root{--clay-text:#a4493a}
+.hero{padding:58px 0 46px}
+.hero:after{width:300px;height:300px;border-radius:0;background:none;border:3px solid #c46a5a;opacity:.75;transform:rotate(45deg);right:-110px;top:6px}
+.hero:before{content:"";position:absolute;width:140px;height:140px;border:2px solid var(--border);transform:rotate(45deg);right:140px;top:170px;z-index:0}
+.section{padding:60px 0}.head{margin-bottom:28px}.case{padding:48px 0}
+
+.tags{display:flex;flex-wrap:wrap;align-items:center;gap:6px 0}
+.tag{font-size:.68rem;font-weight:700;text-transform:uppercase;letter-spacing:.14em;padding:0;border:0;border-radius:0;background:none;color:var(--slate)}
+.tag:first-child{color:var(--clay-text)}
+.tag+.tag::before{content:"";display:inline-block;width:5px;height:5px;background:var(--clay);transform:rotate(45deg);margin:0 11px 2px 11px}
+.aboutgrid,#toolbox .head,.contactbox{display:grid;grid-template-columns:1.1fr .9fr;gap:90px}
+#toolbox .head{align-items:end}.contactbox{align-items:end}.contactbox .btn{justify-self:start}
+@media(max-width:800px){#toolbox .head,.contactbox{grid-template-columns:1fr;gap:20px}}
+.head p.oneline{white-space:normal;max-width:640px}
+.hero .proof{max-width:none}
+.toolcard .tools{display:flex;flex-wrap:wrap;gap:9px 24px}
+.toolcard .tools .tag{position:relative;padding-left:14px;color:#3d4a5c}
+.toolcard .tools .tag::before,.toolcard .tools .tag+.tag::before{content:"";position:absolute;left:0;top:.42em;width:5px;height:5px;margin:0;background:#c46a5a;transform:rotate(45deg)}
+.pdflinks{display:flex;flex-direction:column;gap:6px;align-items:flex-end}
+.clabel{color:var(--clay-text)}
+@media(max-width:800px){.hero{padding:44px 0 36px}.hero:after{width:190px;height:190px;right:-95px;top:18px}.hero:before{display:none}.section{padding:44px 0}.case{padding:38px 0}}
 .eyebrow,.num,.trow .label,.arrow,.pdf{color:var(--clay-text)}
 .section.dark .eyebrow,.section.dark .num{color:var(--border)}
 .eyebrow,.num{font-size:.78rem}.tag{font-size:.75rem}
@@ -102,7 +122,7 @@ h1,h2,h3,p,a{overflow-wrap:break-word;hyphens:auto}
 <section class="hero"><div class="container"><div class="eyebrow">À PROPOS</div><h1>De l’enseignement à la structuration de systèmes documentaires.</h1><p class="intro">Enseignement, traduction, rédaction technique, rédaction structurée et leadership peuvent sembler des voies séparées. Pour moi, ce sont des variations du même métier.</p></div></section>
 <section class="section"><div class="container aboutgrid"><div>
 <div class="eyebrow">MON HISTOIRE</div>
-<p>Je suis Cédric Baer, rédacteur technique installé en Allemagne. Depuis près de 25 ans, je transforme des sujets techniques complexes en documentation que l’on utilise vraiment.</p>
+<p>Je suis Cédric Baer, rédacteur technique et ingénieur de la documentation installé en Allemagne. Depuis près de 25 ans, je transforme des sujets techniques complexes en documentation que l’on utilise vraiment.</p>
 <p>Je n’avais pas prévu de devenir rédacteur technique. J’ai commencé par enseigner — d’abord à de futurs officiers de la Marine française, puis en Angleterre.</p>
 <p>L’enseignement m’a montré à quel point j’aime rendre les choses compréhensibles, et que la langue et l’écriture étaient les outils avec lesquels je voulais travailler. Je suis donc retourné à l’université pour étudier la communication technique et la traduction spécialisée en France.</p>
 <p>Je suis ensuite passé à la rédaction technique et à la traduction, dans le logiciel automobile, les services pétroliers, les télécommunications, l’aérospatiale et l’IT.</p>
